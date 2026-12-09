@@ -942,9 +942,9 @@ function movepoint(index) {
     yrf = yvf*yr/yv;
     zrf = zr;
     
-    let pgf;
-    pgf = rotate([xrf, yrf, zrf], -xangle, 0);
-    pgf = rotate([xrf, yrf, zrf], 0, -yangle);
+    let pgf = [xrf, yrf, zrf];
+    pgf = rotate(pgf, -xangle, 0);
+    pgf = rotate(pgf, 0, -yangle);
     //console.log("xgf:"+pgf[0]+", ygf:"+pgf[1]+", zgf:"+pgf[2]+"; xrf:"+xrf+", yrf:"+yrf+", zrf:"+zrf);
     vertices[index] = structuredClone(pgf);
     // move other points
